@@ -1,0 +1,11 @@
+name:Saqib Noor
+
+on:
+   push:
+      Branches: [ main ]
+   jobs:   
+    demo:
+     runs-on:ubuntu-latest
+     steps:
+      - name:testing
+      run:echo "hello from saqib"
